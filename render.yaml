@@ -1,0 +1,17 @@
+# ملف إعداد للنشر على Render (خطة Free) مع قاعدة بيانات Neon.
+# الاستخدام: ارفع المشروع على GitHub، وبعدها New > Blueprint واختار الريبو.
+services:
+  - type: web
+    name: bayni-wa-baynak
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: DATABASE_URL
+        sync: false

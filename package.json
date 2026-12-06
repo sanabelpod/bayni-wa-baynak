@@ -1,0 +1,21 @@
+{
+  "name": "bayni-wa-baynak",
+  "version": "1.0.0",
+  "private": true,
+  "description": "بيني وبينك — تطبيق محادثة خاص (Node + Express + Socket.IO + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "socket.io": "^4.8.4"
+  }
+}
